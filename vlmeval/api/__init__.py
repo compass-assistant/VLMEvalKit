@@ -27,6 +27,7 @@ from .rbdashmm_chat3_5_api import RBdashMMChat3_5_38B_API, RBdashMMChat3_78B_API
 from .rbdashmm_chat3_api import RBdashChat3_5_API, RBdashMMChat3_API
 from .reka import Reka
 from .sensechat_vision import SenseChatVisionAPI, SenseChatVisionV2API
+from .sganalog import SGAnalogAPI, SGAnalogClaudeAPI
 from .siliconflow import SiliconFlowAPI, TeleMMAPI
 from .taichu import TaichuVLAPI, TaichuVLRAPI
 from .taiyi import TaiyiAPI
@@ -47,4 +48,5 @@ __all__ = [
     'RBdashMMChat3_API', 'RBdashChat3_5_API', 'RBdashMMChat3_78B_API', 'RBdashMMChat3_5_38B_API',
     'VideoChatOnlineV2API', 'TeleMM2_API', 'TeleMM2Thinking_API', 'TogetherAPI', 'GCPVertexAPI',
     'BedrockAPI', 'SenseChatVisionV2API', 'MiniMaxAPI', 'LiteLLMAPI',
+    'SGAnalogAPI', 'SGAnalogClaudeAPI',
 ]
