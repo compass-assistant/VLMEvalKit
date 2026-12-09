@@ -20,6 +20,7 @@ from .lmdeploy import LMDeployAPI, LMDeployWrapper
 from .minimax_api import MiniMaxAPI
 from .mug_u import MUGUAPI
 from .openai_responses import OpenAIResponsesAPI, OpenAIResponsesWrapper
+from .occludebench import OccludeBenchAPI
 from .openai_sdk import OpenAISDKWrapper
 from .qwen_api import QwenAPI
 from .qwen_vl_api import Qwen2VLAPI, QwenVLAPI, QwenVLWrapper
@@ -36,7 +37,7 @@ from .together import TogetherAPI
 from .video_chat_online_v2 import VideoChatOnlineV2API
 
 __all__ = [
-    'OpenAIWrapper', 'HFChatModel', 'GeminiWrapper', 'GPT4V', 'GPTAudio', 'Gemini', 'QwenVLWrapper',
+    'OpenAIWrapper', 'OccludeBenchAPI', 'HFChatModel', 'GeminiWrapper', 'GPT4V', 'GPTAudio', 'Gemini', 'QwenVLWrapper',
     'QwenVLAPI', 'QwenAPI', 'Claude3V', 'Claude_Wrapper', 'Reka', 'GLMVisionAPI', 'CWWrapper',
     'SenseChatVisionAPI', 'HunyuanVision', 'Qwen2VLAPI', 'BlueLMWrapper', 'BlueLM_API',
     'JTVLChatAPI', 'JTVLChatAPI_Mini', 'JTVLChatAPI_2B', 'bailingMMAPI', 'TaiyiAPI', 'TeleMMAPI',
