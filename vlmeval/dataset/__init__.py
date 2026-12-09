@@ -148,6 +148,7 @@ from .siuo import SIUODataset
 from .siuo_gen import SIUOGenDataset
 from .siuo_mcq import SIUOMCQDataset
 from .slidevqa import SlideVQA
+from .spacecast import SpaceCastBench
 from .sparbench import SparBench
 from .spatial457 import Spatial457
 from .spatial_dise import SpatialDISE
@@ -360,7 +361,7 @@ IMAGE_DATASET = [
 IMAGE_DATASET += [
     MindCubeBench, EmbSpatialBench, ViewSpatialBench, MMSIBench, SiteBenchImage,
     SparBench, SpatialVizBench, SpatialDISE, StareBench, OmniSpatialBench, ERQABench, RoboSpatialBench, RefSpatialBench,  # noqa: E501
-    SPBench, ERIQBench, DA2K, SpatialSceneBench
+    SPBench, ERIQBench, DA2K, SpatialSceneBench, SpaceCastBench
 ]
 
 VIDEO_DATASET = [
