@@ -30,6 +30,7 @@ matplotlib
 nest_asyncio
 nltk
 num2words
+networkx
 numpy
 omegaconf>=2.4.0.dev4
 openai

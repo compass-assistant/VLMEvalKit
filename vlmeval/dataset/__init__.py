@@ -136,6 +136,7 @@ from .robospatialbench import RoboSpatialBench
 from .sarena import SArena
 from .scidocbench import SciDocBench
 from .sfebench import SFE
+from .sganalog import SGAnalog
 from .SGI_Bench_1_0.deep_research import SGI_Bench_Deep_Research
 from .SGI_Bench_1_0.dry_experiment import SGI_Bench_Dry_Experiment
 from .SGI_Bench_1_0.experimental_reasoning import SGI_Bench_Experimental_Reasoning
@@ -353,7 +354,7 @@ IMAGE_DATASET = [
     MRareBenchDiagnosis, MRareBenchEvidenceVerif, MolRecBenchWildDataset, BabyVision,
     WildprobeDataset,
     PerceptionBench, SUPERChemDataset, C4Bench, ActiveVisionDataset, E3VQA,
-    MVHBench,
+    MVHBench, SGAnalog,
 ]
 
 # add by EASI team
