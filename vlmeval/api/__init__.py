@@ -1,4 +1,5 @@
 from .arm_thinker import ARM_thinker
+from .agentvqa import AgentVQAOpenAIAPI
 from .bailingmm import bailingMMAPI
 from .bedrock import BedrockAPI
 from .bluelm_api import BlueLM_API, BlueLMWrapper
@@ -47,4 +48,5 @@ __all__ = [
     'RBdashMMChat3_API', 'RBdashChat3_5_API', 'RBdashMMChat3_78B_API', 'RBdashMMChat3_5_38B_API',
     'VideoChatOnlineV2API', 'TeleMM2_API', 'TeleMM2Thinking_API', 'TogetherAPI', 'GCPVertexAPI',
     'BedrockAPI', 'SenseChatVisionV2API', 'MiniMaxAPI', 'LiteLLMAPI',
+    'AgentVQAOpenAIAPI',
 ]
