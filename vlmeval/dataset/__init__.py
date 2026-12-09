@@ -129,6 +129,7 @@ from .qbench_video import QBench_Video, QBench_Video_MCQ, QBench_Video_VQA
 from .reasonmap_plus import ReasonMap_Plus
 from .refadv import RefAdvDataset
 from .refcoco import RefCOCODataset
+from .regap_bench import ReGapBenchDataset
 from .refspatial import RefSpatialDataset
 from .refspatialbench import RefSpatialBench
 from .revsi import ReVSI
@@ -360,7 +361,7 @@ IMAGE_DATASET = [
 IMAGE_DATASET += [
     MindCubeBench, EmbSpatialBench, ViewSpatialBench, MMSIBench, SiteBenchImage,
     SparBench, SpatialVizBench, SpatialDISE, StareBench, OmniSpatialBench, ERQABench, RoboSpatialBench, RefSpatialBench,  # noqa: E501
-    SPBench, ERIQBench, DA2K, SpatialSceneBench
+    SPBench, ERIQBench, DA2K, SpatialSceneBench, ReGapBenchDataset
 ]
 
 VIDEO_DATASET = [
