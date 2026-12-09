@@ -58,6 +58,7 @@ from .hipho import HiPhODataset
 from .image_base import ImageBaseDataset, img_root_map
 from .image_caption import ImageCaptionDataset
 from .image_ccocr import CCOCRDataset
+from .image_mixedqa import ImageMixedQADataset
 from .image_mcq import (CVQA, LEGO, SCAM, AffordanceDataset, CustomMCQDataset, CVBench,
                         GMAIMMBenchDataset, HRBenchDataset, ImageMCQDataset, MedXpertQA_MM_test,
                         MicroBench, MMERealWorld, MMMUDataset, MMMUProDataset, MSEarthMCQ,
@@ -318,7 +319,7 @@ class ConcatDataset(ImageBaseDataset):
 IMAGE_DATASET = [
     ImgMT,
     VisualOverload,
-    ImageCaptionDataset, ImageYORNDataset, ImageMCQDataset, ImageVQADataset,
+    ImageCaptionDataset, ImageYORNDataset, ImageMCQDataset, ImageMixedQADataset, ImageVQADataset,
     MathVision, LENS, MMMUDataset, OCRBench, MathVista, LLaVABench, LLaVABench_KO, VGRPBench, MMVet,  # noqa: E501
     MTVQADataset, TableVQABench, MMLongBench, MemLens, MMLongBenchDoc, VCRDataset, MMDUDataset,
     DUDE, DocScope,

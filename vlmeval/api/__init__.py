@@ -21,6 +21,7 @@ from .minimax_api import MiniMaxAPI
 from .mug_u import MUGUAPI
 from .openai_responses import OpenAIResponsesAPI, OpenAIResponsesWrapper
 from .openai_sdk import OpenAISDKWrapper
+from .plan_bench import PlanBenchGPT4V, PlanBenchOpenAIWrapper
 from .qwen_api import QwenAPI
 from .qwen_vl_api import Qwen2VLAPI, QwenVLAPI, QwenVLWrapper
 from .rbdashmm_chat3_5_api import RBdashMMChat3_5_38B_API, RBdashMMChat3_78B_API
@@ -42,6 +43,7 @@ __all__ = [
     'JTVLChatAPI', 'JTVLChatAPI_Mini', 'JTVLChatAPI_2B', 'bailingMMAPI', 'TaiyiAPI', 'TeleMMAPI',
     'SiliconFlowAPI', 'LMDeployAPI', 'ARM_thinker', 'OpenAISDKWrapper', 'LMDeployWrapper',
     'OpenAIResponsesAPI', 'OpenAIResponsesWrapper',
+    'PlanBenchGPT4V', 'PlanBenchOpenAIWrapper',
     'ClaudeSDKAPI', 'ClaudeSDKWrapper',
     'TaichuVLAPI', 'TaichuVLRAPI', 'DoubaoVL', "MUGUAPI", 'KimiVLAPIWrapper', 'KimiVLAPI',
     'RBdashMMChat3_API', 'RBdashChat3_5_API', 'RBdashMMChat3_78B_API', 'RBdashMMChat3_5_38B_API',
