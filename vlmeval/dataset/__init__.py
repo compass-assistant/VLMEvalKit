@@ -7,6 +7,7 @@ import pandas as pd
 
 from vlmeval.smp import (LMUDataRoot, dump, get_composite_child_eval_file,
                          get_intermediate_file_path, load, localize_df, read_ok, toliststr)
+from .agentvqa import AgentVQA
 from .activevision import ActiveVisionDataset
 from .asclepius import Asclepius
 from .audio_base import AudioBaseDataset
@@ -316,6 +317,7 @@ class ConcatDataset(ImageBaseDataset):
 
 # Add new supported dataset class here
 IMAGE_DATASET = [
+    AgentVQA,
     ImgMT,
     VisualOverload,
     ImageCaptionDataset, ImageYORNDataset, ImageMCQDataset, ImageVQADataset,
