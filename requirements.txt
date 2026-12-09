@@ -49,6 +49,7 @@ rdkit
 requests
 rich
 rouge
+sacrebleu==2.6.0
 scikit-image
 scikit-learn
 sentence_transformers

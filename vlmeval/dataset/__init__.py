@@ -118,6 +118,7 @@ from .mvu_eval import MVUEval
 from .NPMM import NPMM
 from .oceanocr import OceanOCRBench
 from .olmOCRBench.olmocrbench import olmOCRBench
+from .braillebench import BrailleBench
 from .OmniDocBench.omnidocbench import OmniDocBench
 from .omnimat import OmniMat
 from .omnispatialbench import OmniSpatialBench
@@ -353,7 +354,7 @@ IMAGE_DATASET = [
     MRareBenchDiagnosis, MRareBenchEvidenceVerif, MolRecBenchWildDataset, BabyVision,
     WildprobeDataset,
     PerceptionBench, SUPERChemDataset, C4Bench, ActiveVisionDataset, E3VQA,
-    MVHBench,
+    MVHBench, BrailleBench,
 ]
 
 # add by EASI team
